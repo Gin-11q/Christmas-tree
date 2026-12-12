@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia Noël — 3D Gesture Christmas Tree",
+  "description": "An interactive 3D sculpted Christmas tree with PBR ornaments, luminous particles, Polaroid photo gallery, and real-time hand gesture controls.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
